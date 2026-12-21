@@ -1,0 +1,10 @@
+node_modules
+android
+release
+.git
+.github
+dist
+data/raw
+data/railpulse_live.db*
+*.log
+.env*

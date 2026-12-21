@@ -1,0 +1,17 @@
+node_modules/
+dist/
+data/raw/
+data/railpulse_live.db*
+data/*.db-wal
+data/*.db-shm
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/public/
+android/local.properties
+.vercel/
+.env*
+*.log
+release/*.apk
+
+.vercel
